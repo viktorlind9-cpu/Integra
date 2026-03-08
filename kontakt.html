@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt | IntegraAI</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="grid-overlay"></div>
+  <div class="container">
+    <header class="nav">
+      <div class="brand">Integra<span>AI</span></div>
+      <nav class="nav-links">
+        <a href="/index">Start</a>
+        <a href="/tjanster">Tjänster</a>
+        <a href="/losningar">Lösningar</a>
+        <a href="/om-oss">Om oss</a>
+        <a class="active" href="/kontakt">Kontakt</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <p class="eyebrow">Kontakt</p>
+        <h1>Beskriv ert nuläge så tar vi fram en AI-plan</h1>
+        <p>Skicka en intresseanmälan så återkommer vi med förslag på nästa steg och möjlig tidsplan.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <form id="lead-form">
+          <label>
+            Namn
+            <input type="text" name="namn" required>
+          </label>
+          <label>
+            Företag
+            <input type="text" name="foretag" required>
+          </label>
+          <label>
+            E-post
+            <input type="email" name="epost" required>
+          </label>
+          <label>
+            Tjänst
+            <select name="tjanst" required>
+              <option value="">Välj tjänst</option>
+              <option value="AI-röstreceptionist">AI-röstreceptionist</option>
+              <option value="AI-genererad webbplats">AI-genererad webbplats</option>
+              <option value="Processautomation">Processautomation</option>
+            </select>
+          </label>
+          <label>
+            Meddelande
+            <textarea name="meddelande" rows="5" required></textarea>
+          </label>
+          <button class="btn" type="submit">Skicka förfrågan</button>
+        </form>
+        <p id="form-status" class="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; <span data-year></span> IntegraAI</p>
+    </footer>
+  </div>
+  <script src="./main.js"></script>
+</body>
+</html>
